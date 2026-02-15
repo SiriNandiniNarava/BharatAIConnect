@@ -1,0 +1,8 @@
+{
+  "name": "BharatAI Connect",
+  "description": "A multilingual, voice-first AI platform for Indian communities to access government schemes, jobs, and document insights.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
